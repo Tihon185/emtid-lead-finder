@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   import-source:
-    if: ${{ contains(toJSON(github.event.head_commit.added), 'source-bundle-04.b64') }}
+    if: ${{ contains(toJSON(github.event.head_commit.added), 'source-bundle-17.b64') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
