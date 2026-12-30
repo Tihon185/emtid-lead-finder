@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+.pytest_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Local data and exports
+*.sqlite
+*.sqlite3
+*.db
+/data/
+/exports/
+/backups/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
